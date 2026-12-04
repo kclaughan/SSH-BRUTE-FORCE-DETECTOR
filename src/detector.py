@@ -24,3 +24,9 @@ class BruteForceDetector:
             if ip not in self.users_by_ip:
                 self.users_by_ip[ip]=set()
             self.users_by_ip[ip].add(username)
+
+    def flag_suspicious(self):
+        for ip, count in self.failures_by_ip.items():
+            if count >= self.threshold:
+                self.flagged.append((ip, count))
+        self.flagged = sorted(self.flagged, key=lambda pair: pair[1], reverse=True)

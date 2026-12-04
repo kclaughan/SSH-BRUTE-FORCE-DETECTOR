@@ -5,8 +5,8 @@ class LogParser:
 
     def __init__(self, file_path):
         self.file_path = file_path
-        self.events = []         # list of LoginEvent objects
-        self.skipped_lines = 0   # lines that weren't a failed attempt
+        self.events = []
+        self.skipped_lines = 0
 
 
     def load_file(self):
@@ -31,7 +31,7 @@ class LogParser:
 
 
     def get_events(self):
-        """Return the list of LoginEvent objects."""
+
         return self.events
 
 

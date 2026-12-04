@@ -2,6 +2,8 @@
 import os
 from log_parser import LogParser
 from detector import BruteForceDetector
+from report_writer import ReportWriter
+
 
 
 def get_log_path():
@@ -38,15 +40,19 @@ def main():
 
     detector = BruteForceDetector(events,threshold)
     detector .count_failures()
-    print(detector.failures_by_ip["183.62.140.253"])
     detector.find_targeted_users()
-    print(detector.users_by_ip["183.62.140.253"])
     detector.flag_suspicious()
 
     print("IPs To Watch: Suspected Suspicious")
-    for ip, failures in detector.flag_suspicious():
+    for ip, failures in detector.flagged:
+        print(ip,"-", failures,"Failed Attempts = ")
 
-        print(ip,"-", failures,"-","Failed Attempts = ")
+    writer = ReportWriter(detector, "../output")
+    writer.write_text_report()
+    writer.write_csv()
+    writer.make_chart()
+
+
 if __name__=="__main__":
     main()
 
