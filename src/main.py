@@ -8,7 +8,7 @@ from report_writer import ReportWriter
 
 def get_log_path():
     while True:
-        path = (input("Copy and Paste File Path: "))
+        path = (input("Copy and Paste File Path: ".strip('"')))
         if os.path.exists(path):
             return path
         else:

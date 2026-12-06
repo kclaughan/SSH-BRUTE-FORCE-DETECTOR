@@ -1,0 +1,13 @@
+SSH Brute-Force Detection report
+Threshold :5
+
+183.62.140.253 - 286Failed Attempts - Tried :123, 123456, boot, dff, git, oracle, root, test, ubuntu, zhangyan
+187.141.143.180 - 80Failed Attempts - Tried :abc, bssh, butter, cyrus, deploy, eoor, ftp, ghost, git, ingrid, jay, magnos, mysql, nagios, nagios1, oracle, oralce, postgres, postgres1, redhat, root, ted, test, test1, test2, ubuntu, vnc, www
+103.99.0.122 - 46Failed Attempts - Tried :1234, Management, PlcmSpIp, admin, anonymous, cisco, ftp, ftpuser, guest, monitor, operator, pi, root, sshd, support, test, ubnt, user, uucp
+112.95.230.3 - 26Failed Attempts - Tried :pgadmin, root, utsims
+5.188.10.180 - 18Failed Attempts - Tried :0, 0101, 1234, admin, default, ftp, guest
+185.190.58.151 - 17Failed Attempts - Tried :123, admin, api
+123.235.32.19 - 7Failed Attempts - Tried :root
+119.4.203.64 - 6Failed Attempts - Tried :admin
+52.80.34.196 - 5Failed Attempts - Tried :matlab, test, test9
+60.2.12.12 - 5Failed Attempts - Tried :root
